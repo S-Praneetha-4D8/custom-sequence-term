@@ -1,2 +1,6 @@
-# custom-sequence-term
-A Python script that calculates the n-th term of a custom sequence based on whether n is even or odd.
+n=int(input('enter the n term'))
+if n%2==0:
+    term=((n//2-1)*6)
+else:
+    term=((n//2)*7)
+print(term)
